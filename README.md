@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Amal%20S.S&fontSize=60&fontColor=C9A9FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20%26%20Backend%20Developer&descAlignY=58&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Amal%20S.S&fontSize=60&fontColor=C9A9FF&animation=fadeIn&fontAlignY=38&desc=VLSI%20%26%20Embedded%20Systems%20%7C%20AI%2FML%20for%20Hardware&descAlignY=58&descSize=18" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Agentic+AI+%26+RAG+Systems+Engineer;Backend+%2F+Cloud-Native+Developer;4x+National+Hackathon+Winner+%2F+Finalist;Tech+Lead+%40+STUD+EdTech+Startup" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=VLSI+%26+Embedded+Systems+Engineer;Applied+AI+in+Hardware+%2F+Edge+ML;4x+National+Hackathon+Winner+%2F+Finalist;MSc+Electronics+%40+Digital+University+Kerala" alt="Typing SVG" />
 </a>
 
 <br/>
 
+<img src="https://img.shields.io/badge/MSc-VLSI%20%26%20Embedded%20Systems-6D28D9?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/Digital%20University%20Kerala-Present-8B5CF6?style=flat-square&labelColor=1a1a2e" />
 <img src="https://img.shields.io/badge/BCA-AI%2C%20ML%20%26%20Robotics-6D28D9?style=flat-square&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/Yenepoya%20University-2026-8B5CF6?style=flat-square&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/📍-Bengaluru,%20India-7C3AED?style=flat-square&labelColor=1a1a2e" />
+<img src="https://img.shields.io/badge/📍-Thiruvananthapuram,%20Kerala-7C3AED?style=flat-square&labelColor=1a1a2e" />
 
 <br/><br/>
 
@@ -35,18 +36,20 @@
 
 ```
 
-I'm Amal S.S, a Software Engineer specializing in Agentic AI systems, RAG pipelines,
-and cloud-native backend engineering. I graduated with a BCA in AI, ML & Robotics
-from Yenepoya University (2026), and I build production-grade systems spanning
-Python/FastAPI, Go, and containerized microservices.
+I'm Amal S.S, pursuing an MSc in Electronics Engineering (VLSI and Embedded Systems)
+at Digital University Kerala, building on an undergraduate foundation in AI, ML &
+Robotics (BCA, Yenepoya University, 2026). I'm focused on applying machine learning
+to embedded and hardware systems — combining a software/ML background with hands-on
+embedded, IoT, and signal-processing work.
 
-I served as Tech Lead for a 6-member startup team building an AI-assisted EdTech
-platform, and I've won or placed as a finalist in 4 national-level hackathons
-(IBM, Google Cloud, Manipal Hospitals). I recently co-presented research at
-INCON-SDG 2026 on AI-driven cognitive digital twins for smart cities.
+I've won or placed as a finalist in 4 national-level hackathons (IBM, Google Cloud,
+Manipal Hospitals), was a finalist at ISRO's Bharatiya Antariksh Hackathon with a
+solar-flare forecasting system, and co-presented research at INCON-SDG 2026 on
+AI-driven cognitive digital twins for smart cities.
 
-My engineering approach blends product thinking with deep technical execution —
-from designing multi-agent orchestration pipelines to shipping REST APIs at scale.
+My engineering approach blends classical embedded systems thinking with applied ML —
+from anti-spoofing pipelines on resource-constrained hardware to RAG-based retrieval
+systems.
 
 ```
 
@@ -54,11 +57,10 @@ from designing multi-agent orchestration pipelines to shipping REST APIs at scal
 <tr>
 <td>
 
-**🎯 Open To**
-- Software Engineering roles
-- AI / ML Engineering roles
-- Backend Development roles
-- Opportunities across India
+**🎯 Currently**
+- Pursuing MSc Electronics Engineering (VLSI & Embedded Systems) @ DUK
+- Building foundational depth in electronics, embedded systems, and VLSI
+- Applying an AI/ML background to hardware and embedded projects
 
 </td>
 </tr>
@@ -70,7 +72,19 @@ from designing multi-agent orchestration pipelines to shipping REST APIs at scal
 
 **Languages**
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,go,ts,c,cpp,rust&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js,go,ts,rust&theme=dark" />
+</p>
+
+**Embedded & Electronics**
+<p>
+<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" />
+</p>
+
+Raspberry Pi · ESP32 · Arduino · Other Microcontrollers · Embedded Linux · I2C · Sensor Integration
+
+**Backend & Databases**
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,postgres,redis,sqlite,mongodb&theme=dark" />
 </p>
 
 **Frontend**
@@ -78,19 +92,9 @@ from designing multi-agent orchestration pipelines to shipping REST APIs at scal
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts&theme=dark" />
 </p>
 
-**Backend & Databases**
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,postgres,redis,sqlite,mongodb&theme=dark" />
-</p>
-
 **Cloud, DevOps & Tooling**
 <p>
 <img src="https://skillicons.dev/icons?i=gcp,aws,docker,githubactions,git,linux&theme=dark" />
-</p>
-
-**IoT & Embedded**
-<p>
-<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" />
 </p>
 
 ---
@@ -99,16 +103,52 @@ from designing multi-agent orchestration pipelines to shipping REST APIs at scal
 
 | Domain | Proficiency | Details |
 |---|:---:|---|
-| Agentic AI & Orchestration | ⭐⭐⭐⭐ | LangGraph, LangChain, multi-agent routing, autonomous agents |
-| RAG Pipelines | ⭐⭐⭐⭐ | ChromaDB, HyDE query expansion, cross-encoder reranking |
-| LLM Integration | ⭐⭐⭐⭐ | Groq, OpenAI, Gemini, Anthropic APIs, prompt engineering |
 | Computer Vision | ⭐⭐⭐⭐ | OpenCV, YOLOv8, MobileNetV3, ONNX runtime optimization |
+| RAG Pipelines | ⭐⭐⭐⭐ | ChromaDB, HyDE query expansion, cross-encoder reranking |
+| Applied ML for Signal Processing | ⭐⭐⭐ | QPP detection, forecasting from scientific instrument data |
+| LLM Integration | ⭐⭐⭐⭐ | OpenRouter, OpenAI, Gemini, Anthropic APIs, prompt engineering |
+| Agentic AI & Orchestration | ⭐⭐⭐ | LangGraph, LangChain, multi-agent routing |
 | Audio / Speech AI | ⭐⭐⭐ | Whisper, Wav2Lip, SyncNet, MediaPipe |
-| LLMOps / MLOps | ⭐⭐⭐ | Fine-tuning, vector embeddings, deployment pipelines |
 
 ---
 
 ## 🚀 Featured Projects
+
+<details>
+<summary><b>🎭 TruePresence — Embedded Face Recognition Attendance System</b></summary>
+<br/>
+
+Anti-spoofing embedded attendance system deployed on Raspberry Pi 5.
+
+| Metric | Detail |
+|---|---|
+| **Stack** | Python, FastAPI, OpenCV, YOLOv8, MobileNetV3, ONNX, Raspberry Pi 5, Pi Camera |
+| **Scale** | 8-layer anti-spoofing pipeline |
+| **Performance** | 28–30 FPS on CPU-only inference |
+| **Security** | EAR blink detection, HOG texture analysis, challenge-response, screen-spoof detection, CNN liveness classification |
+| **Impact** | 🏆 1st Runner-Up — IBM ICE Virtual Hackathon |
+| **Repository** | [github.com/amalssaienthusiast/TRUEPRESENCE](https://github.com/amalssaienthusiast/TRUEPRESENCE) |
+
+Designed a multi-layer anti-spoofing pipeline combining classical CV techniques with a YOLOv8n screen detector and a MobileNetV3-Small CNN via ONNX, deployed as an embedded IoT attendance node with attendance records synced to a private cloud database.
+
+</details>
+
+<details>
+<summary><b>☀️ QPP-SENTINEL — Solar Flare Forecasting System</b></summary>
+<br/>
+
+Forecasting system for solar flares built for ISRO's Bharatiya Antariksh Hackathon (BAH) 2026.
+
+| Metric | Detail |
+|---|---|
+| **Stack** | Python, Signal Processing, ML |
+| **Data Source** | Quasi-periodic pulsation (QPP) data from ISRO's Aditya-L1 mission |
+| **Impact** | 🎖️ Finalist — Bharatiya Antariksh Hackathon 2025/2026 |
+| **Repository** | Submitted for ISRO BAH 2026 |
+
+Developed a forecasting pipeline that detects quasi-periodic pulsations from Aditya-L1 mission data to anticipate solar flare activity.
+
+</details>
 
 <details>
 <summary><b>🎫 NexDesk — AI-First IT Helpdesk System</b></summary>
@@ -118,52 +158,14 @@ RAG-based IT ticket deflection system with confidence-gated automatic escalation
 
 | Metric | Detail |
 |---|---|
-| **Stack** | Python, FastAPI, RAG, ChromaDB, PostgreSQL, Redis, Docker, Groq LLaMA 3.3 70B |
+| **Stack** | Python, FastAPI, RAG, ChromaDB, PostgreSQL, Redis, Docker, LLaMA 3.3 70B via OpenRouter |
 | **Scale** | Multi-strategy agent routing (round-robin, specialization, load-balanced) |
-| **Performance** | 0.72 confidence threshold for auto-escalation; HyDE + cross-encoder reranking |
+| **Performance** | Confidence-threshold-based routing to human agents; HyDE + cross-encoder reranking |
 | **Security** | Containerized isolation via Docker Compose |
-| **Impact** | Reduces manual ticket triage load; real-time updates via WebSocket |
+| **Impact** | Reduces manual ticket triage load; demo deployed on Hugging Face |
 | **Repository** | [github.com/amalssaienthusiast/NextDesk](https://github.com/amalssaienthusiast/NextDesk) |
 
-Built a RAG-based deflection system pairing ChromaDB retrieval with Groq LLaMA 3.3 70B, including voice-to-ticket transcription via Groq Whisper and Phase 2 retrieval upgrades using HyDE and cross-encoder reranking.
-
-</details>
-
-<details>
-<summary><b>🎭 TruePresence — Face Recognition Attendance System</b></summary>
-<br/>
-
-Anti-spoofing embedded attendance system deployed on Raspberry Pi Zero 2W.
-
-| Metric | Detail |
-|---|---|
-| **Stack** | Python, FastAPI, OpenCV, YOLOv8, MobileNetV3, ONNX, Raspberry Pi Zero 2W |
-| **Scale** | 8-layer anti-spoofing pipeline |
-| **Performance** | 28–30 FPS on CPU-only inference |
-| **Security** | EAR blink detection, HOG texture analysis, challenge-response, screen-spoof detection |
-| **Impact** | 🏆 1st Runner-Up — IBM ICE Virtual Hackathon |
-| **Repository** | [github.com/amalssaienthusiast/TRUEPRESENCE](https://github.com/amalssaienthusiast/TRUEPRESENCE) |
-
-Designed a multi-layer anti-spoofing pipeline combining classical CV techniques with a YOLOv8n screen detector and a MobileNetV3-Small CNN via ONNX, optimized for embedded Linux deployment on resource-constrained hardware.
-
-</details>
-
-<details>
-<summary><b>🎓 STUD — AI-Integrated Learning Platform (Startup)</b></summary>
-<br/>
-
-AI-assisted EdTech platform for children under 12, built as Tech Lead of a 6-member team.
-
-| Metric | Detail |
-|---|---|
-| **Stack** | Go (Gin), Next.js 14, TypeScript, PostgreSQL, Redis, LiveKit |
-| **Scale** | 30+ REST API endpoints, real-time video via LiveKit |
-| **Performance** | Redis-backed session caching |
-| **Security** | Structured RESTful API architecture |
-| **Impact** | AI-assisted problem solving with adaptive progress tracking |
-| **Repository** | Private — Startup IP |
-
-Architected system design and API structure end-to-end as Tech Lead, integrating real-time video, caching, and a PostgreSQL datastore for a live EdTech product.
+Built for a Meta PyTorch Hackathon submission, pairing ChromaDB retrieval with LLaMA 3.3 70B, including voice-to-ticket transcription and Phase 2 retrieval upgrades using HyDE and cross-encoder reranking.
 
 </details>
 
@@ -178,7 +180,6 @@ Multi-agent hospital administration prototype with autonomous patient-facing ass
 | **Stack** | TypeScript, Multi-Agent AI, Autonomous Agents |
 | **Scale** | Multi-persona agent architecture |
 | **Performance** | Context-aware query routing and response generation |
-| **Security** | N/A (prototype) |
 | **Impact** | 🥈 2nd Place — Manipal Hospitals Build Mode Hackathon |
 | **Repository** | [github.com/amalssaienthusiast/Med-HUB-AI](https://github.com/amalssaienthusiast/Med-HUB-AI) |
 
@@ -197,13 +198,18 @@ End-to-end audio-driven lip sync pipeline built as an IBM SkillsBuild academic p
 | **Stack** | Python, Wav2Lip, Whisper, SyncNet, MediaPipe, FastAPI |
 | **Scale** | Full transcription-to-video generation pipeline |
 | **Performance** | SyncNet-scored sync quality validation |
-| **Security** | N/A (research project) |
 | **Impact** | National Finalist — IBM National Hackathon 2024 |
 | **Repository** | [github.com/amalssaienthusiast/Deepfake_lip_sync](https://github.com/amalssaienthusiast/Deepfake_lip_sync) |
 
 Combined Whisper transcription, Wav2Lip video generation, SyncNet quality scoring, and MediaPipe facial landmark detection into a cohesive lip-sync pipeline.
 
 </details>
+
+---
+
+## 📜 Publications
+
+- **"AI-Driven Cognitive Digital Twins for Human-Centric Decision Making in Smart Cities"** — Co-Author & Oral Presenter, INCON-SDG 2026 (Paper ID 2603596)
 
 ---
 
@@ -225,22 +231,6 @@ Completed structured training in Cloud Technologies and Generative AI on the Clo
 <img src="https://img.shields.io/badge/Generative%20AI-6D28D9?style=flat-square" />
 </p>
 
-### Tech Lead — STUD (AI-Integrated Learning Platform)
-`Startup` · AI-assisted EdTech for children under 12
-
-Led a 6-member team, architecting system design and RESTful API structure for a startup EdTech platform with AI-assisted problem solving and adaptive progress tracking.
-
-- Designed and implemented 30+ REST API endpoints in Go/Gin
-- Integrated LiveKit for real-time video communication
-- Implemented Redis session caching and PostgreSQL as primary datastore
-
-<p>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-</p>
-
 ---
 
 ## 🏆 Achievements
@@ -250,12 +240,12 @@ Led a 6-member team, architecting system design and RESTful API structure for a 
 | Recognition | Details |
 |---|---|
 | 🥈 1st Runner-Up | IBM ICE Virtual Hackathon (IBM Academic Partnership) |
-| 🎖️ National Finalist | IBM National Hackathon 2024 |
-| 🥈 2nd Place | Manipal Hospitals Build Mode Hackathon |
+| 🎖️ National Finalist | IBM GenAI National Hackathon |
 | 🥇 Silver Medalist | Google Cloud GenAI Hackathon (Vertex AI, Google Office Bengaluru) |
+| 🥈 2nd Place | Manipal Hospitals Build Mode Hackathon |
+| 🎖️ Finalist | Bharatiya Antariksh Hackathon (ISRO BAH) |
 | 🎓 Participant | IBM THINKFEST 2026 – National Hackathon |
 | 🎓 Participant | Vibeathon 2025 (Polaris School of Technology × Replit) |
-| 🎖️ Finalist | Bharatiya Antariksh Hackathon 2025 |
 | 🎓 Participant | Promptwars — Google via Hack2Skills |
 | 📄 Co-Author & Oral Presenter | INCON-SDG 2026 — "AI-Driven Cognitive Digital Twins for Human-Centric Decision Making in Smart Cities" |
 
@@ -297,6 +287,12 @@ Led a 6-member team, architecting system design and RESTful API structure for a 
 <p>
 <img src="https://img.shields.io/badge/System%20Design%20for%20Software%20Engineers-6D28D9?style=flat-square" />
 </p>
+
+---
+
+## 🌐 Languages
+
+English (Professional) · Malayalam (Native) · Tamil (Conversational) · Kannada (Conversational)
 
 ---
 
@@ -352,22 +348,21 @@ Led a 6-member team, architecting system design and RESTful API structure for a 
 
 ```yaml
 Learning:
-  - Rust
-  - gRPC
-  - Advanced Distributed Systems Design
+  - Verilog & FPGA Design
+  - VLSI Fundamentals
+  - Rust, gRPC
 
 Building:
   - NexDesk Phase 2 (Advanced RAG Retrieval)
-  - STUD EdTech Platform Scaling
+  - QPP-SENTINEL enhancements
 
 Exploring:
+  - Applied ML on Embedded / Edge Hardware
   - Multi-Agent Orchestration at Scale
-  - LLMOps & Production Fine-Tuning
 
-Open To:
-  - Software Engineering Roles
-  - AI / ML Engineering Roles
-  - Backend Development Roles
+Status:
+  - MSc Electronics (VLSI & Embedded Systems) @ Digital University Kerala
+  - Not job hunting — focused on coursework, fundamentals, and hackathon projects
 ```
 
 ---
@@ -385,7 +380,7 @@ Open To:
 
 <div align="center">
 
-*"Building systems that think, scale, and ship — one commit at a time."*
+*"Building systems that sense, compute, and scale — one circuit and one commit at a time."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
 
