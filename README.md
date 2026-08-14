@@ -36,7 +36,7 @@
 
 ```
 
-I'm Amal S.S, pursuing an MSc in Electronics Engineering (VLSI and Embedded Systems)
+I'm Amal S.S, pursuing an MSC in Electronics(VLSI and Embedded Systems)
 at Digital University Kerala, building on an undergraduate foundation in AI, ML &
 Robotics (BCA, Yenepoya University, 2026). I'm focused on applying machine learning
 to embedded and hardware systems — combining a software/ML background with hands-on
